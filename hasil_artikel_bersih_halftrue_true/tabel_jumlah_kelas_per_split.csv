@@ -1,0 +1,4 @@
+split,false,true
+test,1002,998
+train,3489,3511
+val,509,491

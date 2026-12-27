@@ -1,0 +1,13 @@
+resep,cara,backbone,val_loss,val_acc,epoch
+dasar,dua graf,mBERT,0.6417866349220276,0.656,2
+dasar,dua graf,XLM-R,0.6252426505088806,0.654,1
+dasar,dua graf,LaBSE,0.6418464183807373,0.671,2
+dasar,terpisah: dua graf,mBERT,0.6390447020530701,0.636,1
+dasar,terpisah: dua graf,XLM-R,0.6294119954109192,0.631,1
+dasar,terpisah: dua graf,LaBSE,0.6669106483459473,0.618,1
++ VitaminC,dua graf,mBERT,0.6547092795372009,0.657,2
++ VitaminC,dua graf,XLM-R,0.6214548349380493,0.673,2
++ VitaminC,dua graf,LaBSE,0.6514069437980652,0.667,2
++ VitaminC,terpisah: dua graf,mBERT,0.6413155794143677,0.643,1
++ VitaminC,terpisah: dua graf,XLM-R,0.6426154971122742,0.625,1
++ VitaminC,terpisah: dua graf,LaBSE,0.6676005721092224,0.628,1

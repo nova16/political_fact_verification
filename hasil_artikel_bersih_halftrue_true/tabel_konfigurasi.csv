@@ -1,0 +1,28 @@
+parameter,nilai
+kelas,"true, false"
+K_utama,16
+kNN,2
+dimensi_graf,128
+attention_heads,4
+maks_entitas,24
+aktivasi,ReLU
+pooling_graf,mean
+dropout,0.1
+optimizer,AdamW
+weight_decay,0.01
+kandidat_lr,"[0.0001, 0.0003, 0.001]"
+batch,64
+maks_epoch,60
+patience,6
+seeds,"[11, 22, 33, 44, 55]"
+maks_token,512
+mBERT: checkpoint / pooling,google-bert/bert-base-multilingual-cased / mean
+mBERT: parameter encoder (beku),177853440
+mBERT: parameter dilatih,"{'claim_only': 4610, 'text_only': 4610, 'mlp': 119810, 'single': 235266, 'double': 580610}"
+XLM-R: checkpoint / pooling,FacebookAI/xlm-roberta-base / mean
+XLM-R: parameter encoder (beku),278043648
+XLM-R: parameter dilatih,"{'claim_only': 4610, 'text_only': 4610, 'mlp': 119810, 'single': 235266, 'double': 580610}"
+LaBSE: checkpoint / pooling,sentence-transformers/LaBSE / pooler
+LaBSE: parameter encoder (beku),470926848
+LaBSE: parameter dilatih,"{'claim_only': 4610, 'text_only': 4610, 'mlp': 119810, 'single': 235266, 'double': 580610}"
+fine-tuning,"lr encoder 2e-05, lr head 0.0005, epoch 4, batch 16, maks token 512, seeds [11, 22, 33]"

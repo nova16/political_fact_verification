@@ -1,0 +1,24 @@
+cek,n
+"utama: grup sama, latih vs val",0
+"utama: kalimat artikel sama, latih vs val",0
+"utama: grup sama, latih vs uji v6",0
+"utama: kalimat artikel sama, latih vs uji v6",0
+"utama: grup sama, latih vs uji baru",0
+"utama: kalimat artikel sama, latih vs uji baru",0
+"domain: grup sama, latih vs val",0
+"domain: kalimat artikel sama, latih vs val",0
+"domain: grup sama, latih vs non-sosial",0
+"domain: kalimat artikel sama, latih vs non-sosial",0
+"domain: grup sama, latih vs sosial + blog",0
+"domain: kalimat artikel sama, latih vs sosial + blog",0
+"waktu: grup sama, latih vs val",0
+"waktu: kalimat artikel sama, latih vs val",0
+"waktu: grup sama, latih vs klaim terbaru",0
+"waktu: kalimat artikel sama, latih vs klaim terbaru",0
+"tegas: grup sama, latih vs val",0
+"tegas: kalimat artikel sama, latih vs val",0
+"tegas: grup sama, latih vs putusan tegas",0
+"tegas: kalimat artikel sama, latih vs putusan tegas",0
+lintas waktu: klaim latih yang tidak lebih lama dari uji,0
+grup sama: val vs uji baru,0
+kalimat putusan tersisa,0

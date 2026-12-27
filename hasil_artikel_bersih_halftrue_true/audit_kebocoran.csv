@@ -1,0 +1,8 @@
+pemeriksaan,nilai,status
+Klaim identik di train dan val/test,0,LOLOS
+Artikel sama di train dan val/test,0,LOLOS
+Grup klaim mirip yang terbelah antar-partisi,0,LOLOS
+Kalimat artikel yang sama di train dan val/test,0,LOLOS
+Evidence yang masih memuat kalimat putusan,0,LOLOS
+Evidence yang hanya mengulang klaim,0,LOLOS
+Selisih jumlah TRUE dan FALSE per tahun,0,LOLOS

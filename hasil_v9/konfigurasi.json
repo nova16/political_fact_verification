@@ -1,0 +1,37 @@
+{
+ "resep_terpilih": "dasar",
+ "model_utama": "dua graf",
+ "K": 16,
+ "KS": [
+  1,
+  2,
+  4,
+  6,
+  8,
+  12,
+  16,
+  20
+ ],
+ "K_latih_lain": [
+  4
+ ],
+ "seeds_lain": [
+  11,
+  22
+ ],
+ "KNN": 2,
+ "HID": 128,
+ "HEADS": 4,
+ "dropout": 0.1,
+ "epoch": 3,
+ "batch": 8,
+ "lr_encoder": 2e-05,
+ "lr_head": 0.0005,
+ "bobot_bantu": 0.3,
+ "seeds": [
+  11,
+  22,
+  33
+ ],
+ "n_nli": 60000
+}
